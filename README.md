@@ -17,7 +17,7 @@ Element currently **does not** support native stickers (can only display them wh
 - Create new Telegram bot and get bot token by talking to https://t.me/botfather
 - Clone this repository and install dependencies
 ```
-git clone https://codeberg.org/ghostermonster/stickerbridge 
+git clone https://codeberg.org/didek/stickerbridge 
 cd stickerbridge
 pip install -r requirements.txt
 ```
