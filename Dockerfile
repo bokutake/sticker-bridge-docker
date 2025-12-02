@@ -13,8 +13,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libolm-dev \
     libmagic1 \
     libcairo2-dev \
-    libgdk-pixbuf2.0-dev \
+    libgdk-pixbuf-2.0-dev \
     librsvg2-dev \
+    libpango1.0-dev \
+    libffi-dev \
     pkg-config \
     && rm -rf /var/lib/apt/lists/*
     
